@@ -4,7 +4,7 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 
 视频超分辨率文献合集，按研究方向整理综述、方法、数据集与评测工作，涵盖经典重建、深度学习、生成式超分及专用场景。收录正式发表论文与预印本，不限输出分辨率；代码或权重是否公开不影响收录。
 
-目前收录 **465 篇**文献，年份跨度为 **1991–2026 年**，涵盖 **18 个研究方向**。其中包括 **209 篇会议论文**、**153 篇期刊论文**、**25 篇 Workshop 论文**、**78 篇预印本**。
+目前收录 **469 篇**文献，年份跨度为 **1991–2026 年**，涵盖 **18 个研究方向**。其中包括 **209 篇会议论文**、**153 篇期刊论文**、**25 篇 Workshop 论文**、**82 篇预印本**。
 
 [研究方向 / Topics](#contents) · [发表年份 / By year](docs/BY_YEAR.md) · [收录范围 / Scope](docs/COVERAGE.md) · [参与贡献 / Contributing](CONTRIBUTING.md)
 
@@ -23,14 +23,14 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 ### 重建方法与架构 / Reconstruction methods and architectures
 
 - [03. 传统重建与优化 / Classical Reconstruction](#classical)（33 篇）
-- [04. 卷积重建与时空融合 / CNN Reconstruction](#cnn)（45 篇）
+- [04. 卷积重建与时空融合 / CNN Reconstruction](#cnn)（47 篇）
 - [05. 时序对齐与特征传播 / Alignment and Propagation](#alignment)（55 篇）
 - [06. Transformer 与状态空间模型 / Transformers and State Space Models](#architecture)（9 篇）
 
 ### 生成式方法 / Generative methods
 
 - [07. 对抗生成式超分 / GAN-based VSR](#gan)（15 篇）
-- [08. 扩散先验与生成式超分 / Diffusion-based VSR](#generative)（29 篇）
+- [08. 扩散先验与生成式超分 / Diffusion-based VSR](#generative)（30 篇）
 - [09. 单步扩散与蒸馏 / One-step Diffusion and Distillation](#onestep)（17 篇）
 
 ### 退化建模与任务扩展 / Degradations and task extensions
@@ -42,7 +42,7 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 
 ### 高效系统与视频传输 / Efficient systems and video delivery
 
-- [14. 高效、流式与模型压缩 / Efficient and Streaming VSR](#efficiency)（50 篇）
+- [14. 高效、流式与模型压缩 / Efficient and Streaming VSR](#efficiency)（51 篇）
 - [15. 压缩域与传输鲁棒性 / Compression and Delivery](#compression)（24 篇）
 
 ### 专用场景与模态 / Applications and modalities
@@ -177,6 +177,8 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 | 年份 / Year | 论文 / Paper | 出处 / Venue | 研究要点 / Focus | 资源 / Links |
 | --- | --- | --- | --- | --- |
 | 2026 | [C2-STVSR: Correlation-Guided Continuous Spatial-Temporal Video Super-Resolution](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Park_C2-STVSR_Correlation-Guided_Continuous_Spatial-Temporal_Video_Super-Resolution_CVPRW_2026_paper.html) | CVPR Workshops | Convolutional multi-frame reconstruction | [PDF](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Park_C2-STVSR_Correlation-Guided_Continuous_Spatial-Temporal_Video_Super-Resolution_CVPRW_2026_paper.pdf) |
+| 2026 | [Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons](https://arxiv.org/abs/2612.10365) | arXiv · Preprint | Video super-resolution preprint | [PDF](https://arxiv.org/pdf/2612.10365) |
+| 2026 | [SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration](https://arxiv.org/abs/2612.06916) | arXiv · Preprint | Video super-resolution preprint | [PDF](https://arxiv.org/pdf/2612.06916) |
 | 2025 | [Small Clips, Big Gains: Learning Long-Range Refocused Temporal Information for Video Super-Resolution](https://arxiv.org/abs/2505.02159) | arXiv · Preprint | Long-range refocused temporal information learned from short training clips<br>Tags: alignment | [PDF](https://arxiv.org/pdf/2505.02159) · 待发布 · [Repo](https://github.com/CVL-UESTC/LRTI-VSR) |
 | 2024 | [Learning Truncated Causal History Model for Video Restoration](https://proceedings.neurips.cc/paper_files/paper/2024/hash/309fd617a4168d592e543690fbd094db-Abstract-Conference.html) | NeurIPS | Turtle; truncated causal history; includes VSR | [PDF](https://proceedings.neurips.cc/paper_files/paper/2024/file/309fd617a4168d592e543690fbd094db-Paper-Conference.pdf) · [Code](https://github.com/Ascend-Research/Turtle) · [Project](https://kjanjua26.github.io/turtle/) |
 | 2023 | [Joint Video Rolling Shutter Correction and Super-Resolution](https://openaccess.thecvf.com/content/WACV2023/html/Gupta_Joint_Video_Rolling_Shutter_Correction_and_Super-Resolution_WACV_2023_paper.html) | WACV | Convolutional multi-frame reconstruction | [PDF](https://openaccess.thecvf.com/content/WACV2023/papers/Gupta_Joint_Video_Rolling_Shutter_Correction_and_Super-Resolution_WACV_2023_paper.pdf) |
@@ -351,6 +353,7 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 | 2026 | [LVTINO: LAtent Video consisTency INverse sOlver for High Definition Video Restoration](https://iclr.cc/virtual/2026/poster/10011196) | ICLR | Zero-shot consistency-model inverse solver<br>Tags: self/zero-shot | [PDF](https://iclr.cc/media/iclr-2026/Slides/10011196.pdf) · [Code](https://github.com/LATINO-PRO/LVTINO) · [Project](https://latino-pro.github.io/LVTINO/) |
 | 2026 | [Rethinking Diffusion Model-Based Video Super-Resolution: Leveraging Dense Guidance from Aligned Features](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Rethinking_Diffusion_Model-Based_Video_Super-Resolution_Leveraging_Dense_Guidance_from_Aligned_CVPR_2026_paper.html) | CVPR | Dense guidance from aligned features<br>Tags: diffusion | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Rethinking_Diffusion_Model-Based_Video_Super-Resolution_Leveraging_Dense_Guidance_from_Aligned_CVPR_2026_paper.pdf) · [Code](https://github.com/tszssong/DGAF-VSR) |
 | 2026 | [SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution](https://iclr.cc/virtual/2026/poster/10008775) | ICLR | Latent-cascaded generative upsampling | [PDF](https://iclr.cc/media/iclr-2026/Slides/10008775.pdf) · [Project](https://simplegvr.github.io/) |
+| 2026 | [Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution](https://arxiv.org/abs/2612.08166) | arXiv · Preprint | Video super-resolution preprint | [PDF](https://arxiv.org/pdf/2612.08166) |
 | 2026 | [STCDiT: Spatio-Temporally Consistent Diffusion Transformer for High-Quality Video Super-Resolution](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_STCDiT_Spatio-Temporally_Consistent_Diffusion_Transformer_for_High-Quality_Video_Super-Resolution_CVPR_2026_paper.html) | CVPR | Motion-aware reconstruction and anchor guidance<br>Tags: diffusion, spatiotemporal | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_STCDiT_Spatio-Temporally_Consistent_Diffusion_Transformer_for_High-Quality_Video_Super-Resolution_CVPR_2026_paper.pdf) · [Code](https://github.com/JyChen9811/STCDiT) · [Project](https://jychen9811.github.io/STCDiT_page) |
 | 2026 | [Vivid-VR: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration](https://iclr.cc/virtual/2026/poster/10008888) | ICLR | DiT-based photorealistic restoration<br>Tags: diffusion | [Code](https://github.com/csbhr/Vivid-VR) |
 | 2026 | [WEVSR: Video Diffusion Generators for Real-World Video Super-Resolution with Wavelet-Enhanced VAE Encoder](https://proceedings.mlr.press/v306/chen26ce.html) | ICML | Wavelet-enhanced VAE encoder<br>Tags: diffusion | [PDF](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26ce/chen26ce.pdf) · [Code](https://github.com/elvinyychen/WEVSR) |
@@ -546,6 +549,7 @@ A categorized collection of video super-resolution (VSR) papers, covering classi
 | 年份 / Year | 论文 / Paper | 出处 / Venue | 研究要点 / Focus | 资源 / Links |
 | --- | --- | --- | --- | --- |
 | 2026 | [Accelerating Video Inverse Problem Solvers with Autoregressive Diffusion Models](https://neurips.cc/virtual/2026/poster/151472) | NeurIPS | AVIS/AVIS Flash 自回归求解视频空间及时空超分<br>Tags: Streaming, Inverse problems | [PDF](https://arxiv.org/pdf/2605.20624) · [Code](https://github.com/star-kwon/ar-video-inverse) · [Project](https://avis-project.github.io/) |
+| 2026 | [DeltaSR: Spiking Video Upscaling with Online Alertness Tuning](https://arxiv.org/abs/2612.07397) | arXiv · Preprint | Video super-resolution preprint | [PDF](https://arxiv.org/pdf/2612.07397) |
 | 2026 | [FedVSR: Towards Model-Agnostic Federated Learning in Video Super-Resolution](https://doi.org/10.1145/3793853.3795752) | ACM MMSys | Model-agnostic federated learning for distributed VSR training | [PDF](https://arxiv.org/pdf/2503.13745) · [Code](https://github.com/alimd94/FedVSR) |
 | 2026 | [FlashVSR: Towards Real-time Diffusion-Based Streaming Video Super Resolution](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_FlashVSR_Towards_Real-time_Diffusion-Based_Streaming_Video_Super_Resolution_CVPR_2026_paper.html) | CVPR | One-step streaming diffusion<br>Tags: diffusion, online/streaming | [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhuang_FlashVSR_Towards_Real-time_Diffusion-Based_Streaming_Video_Super_Resolution_CVPR_2026_paper.pdf) · [Code](https://github.com/OpenImagingLab/FlashVSR) · [Project](https://zhuang2002.github.io/FlashVSR/) |
 | 2026 | [High-Throughput Generative Video Super-Resolution on a Single Consumer GPU](https://arxiv.org/abs/2610.13179) | arXiv · Preprint | Zero-shot one-step upscaling with interleaved temporal stabilization<br>Tags: diffusion, hybrid attention | [PDF](https://arxiv.org/pdf/2610.13179) · 待发布 |

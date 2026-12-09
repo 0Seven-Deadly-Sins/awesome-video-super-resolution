@@ -4,7 +4,7 @@
 
 按年份从新到旧排列，同年按论文标题的字母顺序排列，忽略大小写与标点。正式版本使用经核验的发表年份，预印本使用首次提交年份；括号内为该年文献篇数。
 
-- [2026](#2026)（76 篇）
+- [2026](#2026)（80 篇）
 - [2025](#2025)（67 篇）
 - [2024](#2024)（50 篇）
 - [2023](#2023)（34 篇）
@@ -45,6 +45,7 @@
 - [Collaborative Feedback Discriminative Propagation for Video Super-Resolution](https://doi.org/10.1109/tpami.2026.3668757) — IEEE Transactions on Pattern Analysis and Machine Intelligence
 - [Compressed-Domain-Aware Online Video Super-Resolution](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Compressed-Domain-Aware_Online_Video_Super-Resolution_CVPR_2026_paper.html) — CVPR
 - [Continuous Space-Time Video Super-Resolution with 3D Fourier Fields](https://iclr.cc/virtual/2026/poster/10008618) — ICLR
+- [DeltaSR: Spiking Video Upscaling with Online Alertness Tuning](https://arxiv.org/abs/2612.07397) — arXiv · 预印本
 - [DiffST: Spatiotemporal-Aware Diffusion for Real-World Space-Time Video Super-Resolution](https://arxiv.org/abs/2605.13182) — arXiv · 预印本
 - [Diffusion Plug-in Priors for Self-Supervised Ultrasound Video Restoration](https://arxiv.org/abs/2611.05206) — arXiv · 预印本
 - [DiTVR: Zero-Shot Diffusion Transformer for Video Restoration](https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/html/Gao_DiTVR_Zero-Shot_Diffusion_Transformer_for_Video_Restoration_CVPRW_2026_paper.html) — CVPR Workshops
@@ -76,6 +77,7 @@
 - [LVTINO: LAtent Video consisTency INverse sOlver for High Definition Video Restoration](https://iclr.cc/virtual/2026/poster/10011196) — ICLR
 - [MambaOVSR: Multiscale Fusion with Global Motion Modeling for Chinese Opera Video Super-Resolution](https://ojs.aaai.org/index.php/AAAI/article/view/37261) — AAAI
 - [NanoVSR: Towards Real-Time Video Super-Resolution on Edge Devices](https://eccv.ecva.net/virtual/2026/poster/5988) — ECCV
+- [Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons](https://arxiv.org/abs/2612.10365) — arXiv · 预印本
 - [PixelSpline: Continuous Space-Time Video Super-Resolution via Endpoint-Anchored Shared Pixel Trajectories](https://arxiv.org/abs/2611.06870) — arXiv · 预印本
 - [PS-SR: Pseudo-Single-Step Video Super-Resolution via Speculative Diffusion](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PS-SR_Pseudo-Single-Step_Video_Super-Resolution_via_Speculative_Diffusion_CVPR_2026_paper.html) — CVPR
 - [QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution](https://ojs.aaai.org/index.php/AAAI/article/view/37257) — AAAI
@@ -90,10 +92,12 @@
 - [SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training](https://iclr.cc/virtual/2026/poster/10006682) — ICLR
 - [Seeing the Unseen: Zooming in the Dark with Event Cameras](https://ojs.aaai.org/index.php/AAAI/article/view/37478) — AAAI
 - [SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution](https://iclr.cc/virtual/2026/poster/10008775) — ICLR
+- [SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration](https://arxiv.org/abs/2612.06916) — arXiv · 预印本
 - [SoL-Refiner: Speed-of-Light One-Step Refinement for High-Resolution Video](https://arxiv.org/abs/2609.37969) — arXiv · 预印本
 - [SparkVSR: Interactive Video Super-Resolution via Sparse Keyframe Propagation](https://eccv.ecva.net/virtual/2026/poster/5604) — ECCV
 - [Spatio-Temporal Distortion Aware Omnidirectional Video Super-Resolution](https://ojs.aaai.org/index.php/AAAI/article/view/37215) — AAAI
 - [SpatioTemporal Difference Network for Video Depth Super-Resolution](https://ojs.aaai.org/index.php/AAAI/article/view/38011) — AAAI
+- [Stably Wrong: Temporal Filtering Stabilises Hallucination in Generative Video Super-Resolution](https://arxiv.org/abs/2612.08166) — arXiv · 预印本
 - [STCDiT: Spatio-Temporally Consistent Diffusion Transformer for High-Quality Video Super-Resolution](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_STCDiT_Spatio-Temporally_Consistent_Diffusion_Transformer_for_High-Quality_Video_Super-Resolution_CVPR_2026_paper.html) — CVPR
 - [Stream-DiffVSR: Low-Latency Streamable Video Super-Resolution via Auto-Regressive Diffusion](https://eccv.ecva.net/virtual/2026/poster/3212) — ECCV
 - [Streaming-Aware Diffusion for Real-Time Video Super-Resolution via Cross-Step Attention](https://arxiv.org/abs/2610.11746) — arXiv · 预印本
